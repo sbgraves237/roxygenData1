@@ -1,10 +1,10 @@
 Package: roxygenData1
-Title: Toy package with data using roxygen2
+Title: Package with data using roxygen2
 Version: 0.0.0.9000
 Authors@R: 
     person("Spencer", "Graves", , "spencer.graves@effectivedefense.org", 
             role = c("aut", "cre"))
-Description: Toy package with data using roxygen2
+Description: How does roxygen2 support data objects?
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
